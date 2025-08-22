@@ -1,0 +1,45 @@
+body{
+    background-color: purple;
+    display: flex;
+    justify-content:flex-end;
+    height: 100vh;
+    margin: 0;
+
+}
+main{
+    display: flex;
+    background-color: white;
+    width: 670px;
+flex-direction: column;
+justify-content:center;
+padding: 30px;
+color: rgb(177, 11, 177);
+
+}
+input{
+    border: none;
+border-bottom: solid rgba(0, 0, 0, 0.712) 4px;
+outline: none;
+}
+
+button{
+    border-radius: 1px;
+    border: none;
+    background-color: purple;
+    color: white;
+    font-size: 20px;
+    height: 40px;
+    margin-top: 25px;
+
+}
+
+.Sign{
+    background-color: white;
+    color: purple;
+    margin-left: 15px;
+}
+
+label{
+    margin-top: 40px;
+    color: black;
+}
